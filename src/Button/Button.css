@@ -1,0 +1,9 @@
+Button {
+    color:beige;
+    background-color: black;
+}
+Button:hover {
+    transform: translatey(-10px);
+    transition: ease-in-out 0.5s ;
+    background-color: rgb(26, 26, 26);
+}
